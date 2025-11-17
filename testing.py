@@ -16,7 +16,7 @@ client = httpx.Client(verify=False, timeout=None)
 llm = ChatOpenAI(
     base_url="https://genailab.tcs.in",
     model="azure/genailab-maas-gpt-4o-mini",
-    api_key="sk-qyjqVozaHTcgKHBFf9BgNg",
+    api_key="",
     http_client=client
 )
 
@@ -47,3 +47,4 @@ def cosine_similarity(a, b):
 
 similarity = cosine_similarity(embedding1, embedding2)
 print(f"Cosine Similarity: {similarity:.4f}")
+
